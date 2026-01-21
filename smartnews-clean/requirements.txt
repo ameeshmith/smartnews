@@ -1,0 +1,43 @@
+# core app
+streamlit
+fastapi
+uvicorn[standard]
+requests
+python-dotenv
+
+# scraping / html
+newspaper3k
+beautifulsoup4
+lxml_html_clean
+lxml
+
+# embeddings & models
+sentence-transformers
+transformers
+tokenizers
+accelerate
+datasets
+sentencepiece
+codecarbon
+
+# vector DB / index
+faiss-cpu
+
+# file export
+python-pptx
+reportlab
+Pillow
+
+# utilities
+tqdm
+regex
+
+transformers>=4.30.0
+datasets>=2.10.0
+torch>=2.0.0
+scikit-learn
+numpy
+pandas
+
+reportlab
+
